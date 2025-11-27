@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NotesApp</string>
+    <string name="notes_list_title">Notes</string>
+    <string name="note_detail_title">Note Detail</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_menu">Settings</string>
+    <string name="dark_theme">Dark Theme</string>
+    <string name="light_theme">Light Theme</string>
+    <string name="note_title">Title</string>
+    <string name="note_content">Content</string>
+    <string name="sample_note_title">Sample Note %1$d</string>
+    <string name="sample_note_content">This is the content of note number %1$d. It contains some sample text to demonstrate the app functionality.</string>
+</resources>
+
